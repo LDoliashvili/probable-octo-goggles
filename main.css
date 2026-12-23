@@ -71,3 +71,11 @@ summary::after {
 details[open] summary::after {
     transform: rotate(225deg);
 }
+
+details p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #787887;
+    margin-top: 10px;
+    font-weight: 400;
+}
