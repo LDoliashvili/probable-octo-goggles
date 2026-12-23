@@ -67,3 +67,7 @@ summary::after {
     top: 2px;
     transform: rotate(45deg);
 }
+
+details[open] summary::after {
+    transform: rotate(225deg);
+}
