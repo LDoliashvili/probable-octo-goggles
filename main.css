@@ -3,3 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #B068E9, #6463E7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
