@@ -52,3 +52,18 @@ summary {
     line-height: 100%;
 }
 
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid #F47B56;
+    border-bottom: 2px solid #F47B56;
+    position: absolute;
+    right: 5px;
+    top: 2px;
+    transform: rotate(45deg);
+}
